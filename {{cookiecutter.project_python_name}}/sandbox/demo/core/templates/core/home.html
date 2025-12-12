@@ -1,0 +1,22 @@
+{% raw %}
+{% extends 'core/intermediate.html' %}
+{% load i18n static %}
+
+{% block title %}{% trans {% endraw %}'{{cookiecutter.project_python_name}} Demo'{% raw %} %}{% endblock %}
+
+{% block content %}
+  <h2>Hello from {% endraw %}{{cookiecutter.project_python_name}} Demo{% raw %} Demo</h2>
+
+  <p class="introduction">
+    {% if user.is_authenticated %}
+      You are logged in as {{user}}.
+    {% else %}
+      You are not logged in.
+    {% endif %}
+  </p>
+
+  <p>
+    {{ mydata }}
+  </p>
+{% endblock %}
+{% endraw %}
